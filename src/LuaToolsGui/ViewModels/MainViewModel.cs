@@ -36,7 +36,7 @@ public partial class MainViewModel : ObservableObject
     [ObservableProperty] private bool _isSigningIn;
     [ObservableProperty] private string? _signInError;
 
-    // Navigation callbacks wired by App.OnStartup.
+    // Navigation callbacks wired by MainWindow after construction.
     public Action? NavigateToHome { get; set; }
     public Action? NavigateToDownload { get; set; }
     public Action? NavigateToManage { get; set; }

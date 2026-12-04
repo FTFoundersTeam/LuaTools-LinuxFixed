@@ -41,32 +41,32 @@
                                 HorizontalAlignment="Stretch"
                                 HorizontalContentAlignment="Left"
                                 Margin="0,0,0,2"
-                                Command="{Binding NavigateDownloadCommand}" />
+                                Command="{Binding NavigateDownloadViewCommand}" />
                         <Button Content="{x:Static res:Strings.Nav_Manage}"
                                 HorizontalAlignment="Stretch"
                                 HorizontalContentAlignment="Left"
                                 Margin="0,0,0,2"
-                                Command="{Binding NavigateManageCommand}" />
+                                Command="{Binding NavigateManagePageCommand}" />
                         <Button Content="{x:Static res:Strings.Nav_Builds}"
                                 HorizontalAlignment="Stretch"
                                 HorizontalContentAlignment="Left"
                                 Margin="0,0,0,2"
-                                Command="{Binding NavigateBuildsCommand}" />
+                                Command="{Binding NavigateBuildsPageCommand}" />
                         <Button Content="{x:Static res:Strings.Nav_Mode}"
                                 HorizontalAlignment="Stretch"
                                 HorizontalContentAlignment="Left"
                                 Margin="0,0,0,2"
-                                Command="{Binding NavigateModeCommand}" />
+                                Command="{Binding NavigateModePageCommand}" />
                         <Button Content="{x:Static res:Strings.Nav_Fixes}"
                                 HorizontalAlignment="Stretch"
                                 HorizontalContentAlignment="Left"
                                 Margin="0,0,0,2"
-                                Command="{Binding NavigateFixesCommand}" />
+                                Command="{Binding NavigateFixesPageCommand}" />
                         <Button Content="Plugin"
                                 HorizontalAlignment="Stretch"
                                 HorizontalContentAlignment="Left"
                                 Margin="0,0,0,2"
-                                Command="{Binding NavigatePluginCommand}" />
+                                Command="{Binding NavigatePluginPageCommand}" />
                     </StackPanel>
 
                     <StackPanel DockPanel.Dock="Top" Spacing="2" Margin="0,8,0,0">
@@ -77,11 +77,11 @@
                         <Button Content="{x:Static res:Strings.Nav_Downloads}"
                                 HorizontalAlignment="Stretch"
                                 HorizontalContentAlignment="Left"
-                                Command="{Binding NavigateDownloadsCommand}" />
+                                Command="{Binding NavigateDownloadsPageCommand}" />
                         <Button Content="{x:Static res:Strings.Nav_Settings}"
                                 HorizontalAlignment="Stretch"
                                 HorizontalContentAlignment="Left"
-                                Command="{Binding NavigateSettingsCommand}" />
+                                Command="{Binding NavigateSettingsPageCommand}" />
                     </StackPanel>
 
                     <StackPanel DockPanel.Dock="Bottom" Margin="8,4,8,8" Spacing="4">

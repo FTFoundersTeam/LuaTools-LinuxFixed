@@ -22,6 +22,17 @@ public partial class MainWindow : Window
         DataContext = viewModel;
         InitializeComponent();
 
+        // The view-model commands invoke these delegates to navigate through this window.
+        _vm.NavigateToHome = () => Navigate(typeof(HomeView));
+        _vm.NavigateToDownload = NavigateToAdd;
+        _vm.NavigateToManage = NavigateToManage;
+        _vm.NavigateToBuilds = NavigateToBuilds;
+        _vm.NavigateToMode = NavigateToMode;
+        _vm.NavigateToFixes = NavigateToFixes;
+        _vm.NavigateToPlugin = NavigateToPlugin;
+        _vm.NavigateToDownloads = NavigateToDownloads;
+        _vm.NavigateToSettings = NavigateToSettings;
+
         Loaded += async (_, _) =>
         {
             Navigate(typeof(HomeView));
